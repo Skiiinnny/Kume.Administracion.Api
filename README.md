@@ -2,6 +2,18 @@
 
 Microservicio de administración .NET 10 con arquitectura en capas (Clean Architecture).
 
+## Subir a GitHub
+
+Si acabas de clonar o inicializar el repo y quieres subir a GitHub:
+
+1. Crea un repositorio vacío en GitHub (sin README ni .gitignore).
+2. Ejecuta:
+
+```bash
+git remote add origin https://github.com/TU_USUARIO/Kume.Administracion.Api.git
+git push -u origin main
+```
+
 ## Requisitos
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download)
