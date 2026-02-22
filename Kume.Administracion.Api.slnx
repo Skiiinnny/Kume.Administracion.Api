@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/01 - Presentation/">
+    <Project Path="Kume.Administracion.Api/Kume.Administracion.Api.csproj" />
+  </Folder>
+  <Folder Name="/02 - Domain/">
+    <Project Path="Kume.Administracion.Domain/Kume.Administracion.Domain.csproj" />
+  </Folder>
+  <Folder Name="/03 - Application/">
+    <Project Path="Kume.Administracion.Application/Kume.Administracion.Application.csproj" />
+  </Folder>
+  <Folder Name="/04 - Infrastructure/">
+    <Project Path="Kume.Administracion.Infrastructure/Kume.Administracion.Infrastructure.csproj" />
+  </Folder>
+</Solution>
